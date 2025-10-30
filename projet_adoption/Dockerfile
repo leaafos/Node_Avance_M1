@@ -1,4 +1,4 @@
-FROM sitespeedio/node:unbuntu-22.04-nodejs-18.18.0
+FROM sitespeedio/node:ubuntu-22.04-nodejs-18.18.0
 
 # Set application working directory
 WORKDIR /usr/src/app
